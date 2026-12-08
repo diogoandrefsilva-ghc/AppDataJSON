@@ -3235,6 +3235,18 @@
       "reimbursed": false,
       "id": "e1794386450620hwu0",
       "fy": "FY27"
+    },
+    {
+      "type": "Meal",
+      "date": "2026-11-13",
+      "desc": "Taberna da Fonte",
+      "amount": 118.75,
+      "finalAmount": null,
+      "quinzena": "",
+      "pending": false,
+      "reimbursed": true,
+      "id": "e1796717654159wtnk",
+      "fy": "FY26"
     }
   ]
 }
