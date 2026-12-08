@@ -3283,6 +3283,18 @@
       "reimbursed": false,
       "id": "e1796717864857dyyt",
       "fy": "FY27"
+    },
+    {
+      "type": "Galp",
+      "date": "2026-12-07",
+      "desc": "A3 Trofa",
+      "amount": 79.26,
+      "finalAmount": null,
+      "quinzena": "",
+      "pending": false,
+      "reimbursed": false,
+      "id": "e1796717904818ddf1",
+      "fy": "FY27"
     }
   ]
 }
