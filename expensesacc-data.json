@@ -3247,6 +3247,18 @@
       "reimbursed": true,
       "id": "e1796717654159wtnk",
       "fy": "FY26"
+    },
+    {
+      "type": "Meal",
+      "date": "2026-11-20",
+      "desc": "Dote",
+      "amount": 77,
+      "finalAmount": null,
+      "quinzena": "",
+      "pending": false,
+      "reimbursed": true,
+      "id": "e1796717692515odhp",
+      "fy": "FY26"
     }
   ]
 }
