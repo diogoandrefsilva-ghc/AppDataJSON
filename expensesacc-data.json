@@ -3271,6 +3271,18 @@
       "reimbursed": true,
       "id": "e17967177300685ee7",
       "fy": "FY26"
+    },
+    {
+      "type": "Galp",
+      "date": "2026-11-29",
+      "desc": "Alcochete",
+      "amount": 79.99,
+      "finalAmount": null,
+      "quinzena": "",
+      "pending": false,
+      "reimbursed": false,
+      "id": "e1796717864857dyyt",
+      "fy": "FY27"
     }
   ]
 }
