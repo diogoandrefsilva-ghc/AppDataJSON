@@ -3259,6 +3259,18 @@
       "reimbursed": true,
       "id": "e1796717692515odhp",
       "fy": "FY26"
+    },
+    {
+      "type": "Meal",
+      "date": "2026-11-20",
+      "desc": "Petiscos e Companhia",
+      "amount": 150,
+      "finalAmount": null,
+      "quinzena": "",
+      "pending": false,
+      "reimbursed": true,
+      "id": "e17967177300685ee7",
+      "fy": "FY26"
     }
   ]
 }
